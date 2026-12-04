@@ -16,23 +16,23 @@
 <text x="54" y="30" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="16" font-weight="600" fill="#7aa2f7">Top Languages</text>
 </g>
 <g style="animation: slideUp 0.4s ease-out forwards;">
-<rect x="22" y="50" width="285.55891238670694" height="11" fill="#DA5B0B" rx="2.5"/>
-<rect x="307.55891238670694" y="50" width="76.83383685800604" height="11" fill="#3572A5" rx="2.5"/>
-<rect x="384.39274924471295" y="50" width="24.241691842900302" height="11" fill="#3178c6" rx="2.5"/>
-<rect x="408.63444108761325" y="50" width="12.326283987915408" height="11" fill="#e34c26" rx="2.5"/>
-<rect x="420.96072507552867" y="50" width="9.0392749244713" height="11" fill="#f34b7d" rx="2.5"/>
+<rect x="22" y="50" width="284.3262839879154" height="11" fill="#DA5B0B" rx="2.5"/>
+<rect x="306.3262839879154" y="50" width="78.06646525679758" height="11" fill="#3572A5" rx="2.5"/>
+<rect x="384.392749244713" y="50" width="24.241691842900302" height="11" fill="#3178c6" rx="2.5"/>
+<rect x="408.6344410876133" y="50" width="12.326283987915408" height="11" fill="#e34c26" rx="2.5"/>
+<rect x="420.9607250755287" y="50" width="9.0392749244713" height="11" fill="#f34b7d" rx="2.5"/>
 </g>
 <g style="animation: slideUp 0.5s ease-out forwards; animation-delay: 100ms;">
 <text x="22" y="74" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="12" fill="#c0caf5">Jupyter Notebook</text>
 <rect x="148" y="69" width="145" height="6" fill="none" stroke="#2f334d" stroke-width="0.8" rx="2.5" opacity="0.3"/>
-<rect style="animation: scaleInBar 0.6s ease-out forwards; transform-origin: left; animation-delay: 160ms;" x="148" y="69" width="100.77499999999999" height="6" fill="#DA5B0B" rx="2.5"/>
-<text x="301" y="74" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="11" fill="#565f89" text-anchor="start">69.5%</text>
+<rect style="animation: scaleInBar 0.6s ease-out forwards; transform-origin: left; animation-delay: 160ms;" x="148" y="69" width="100.34" height="6" fill="#DA5B0B" rx="2.5"/>
+<text x="301" y="74" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="11" fill="#565f89" text-anchor="start">69.2%</text>
 </g>
 <g style="animation: slideUp 0.5s ease-out forwards; animation-delay: 160ms;">
 <text x="22" y="90" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="12" fill="#c0caf5">Python</text>
 <rect x="148" y="85" width="145" height="6" fill="none" stroke="#2f334d" stroke-width="0.8" rx="2.5" opacity="0.3"/>
-<rect style="animation: scaleInBar 0.6s ease-out forwards; transform-origin: left; animation-delay: 220ms;" x="148" y="85" width="27.115" height="6" fill="#3572A5" rx="2.5"/>
-<text x="301" y="90" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="11" fill="#565f89" text-anchor="start">18.7%</text>
+<rect style="animation: scaleInBar 0.6s ease-out forwards; transform-origin: left; animation-delay: 220ms;" x="148" y="85" width="27.55" height="6" fill="#3572A5" rx="2.5"/>
+<text x="301" y="90" font-family="'Cascadia Code', 'Fira Code', monospace" font-size="11" fill="#565f89" text-anchor="start">19.0%</text>
 </g>
 <g style="animation: slideUp 0.5s ease-out forwards; animation-delay: 220ms;">
 <text x="22" y="106" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif" font-size="12" fill="#c0caf5">TypeScript</text>
